@@ -1,0 +1,10 @@
+# Porto source — reference only, never deployed
+template/
+
+# Porto vendor/theme assets — third-party libs, not committed
+vendor/
+theme-css/
+theme-js/
+
+# macOS
+.DS_Store

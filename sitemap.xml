@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home -->
+  <url>
+    <loc>https://agilidaddigital.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Quiénes Somos / About -->
+  <url>
+    <loc>https://agilidaddigital.com/nosotros.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/nosotros.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/nosotros.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agilidaddigital.com/nosotros.php?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/nosotros.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/nosotros.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Metodología / Methodology -->
+  <url>
+    <loc>https://agilidaddigital.com/metodologia.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/metodologia.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/metodologia.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agilidaddigital.com/metodologia.php?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/metodologia.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/metodologia.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Cómo te Ayudamos / How We Help -->
+  <url>
+    <loc>https://agilidaddigital.com/como-te-ayudamos.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/como-te-ayudamos.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/como-te-ayudamos.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agilidaddigital.com/como-te-ayudamos.php?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/como-te-ayudamos.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/como-te-ayudamos.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Servicios / Services -->
+  <url>
+    <loc>https://agilidaddigital.com/servicios.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/servicios.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/servicios.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://agilidaddigital.com/servicios.php?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/servicios.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/servicios.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Contacto / Contact -->
+  <url>
+    <loc>https://agilidaddigital.com/contacto.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/contacto.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/contacto.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agilidaddigital.com/contacto.php?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agilidaddigital.com/contacto.php?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agilidaddigital.com/contacto.php?lang=en"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
