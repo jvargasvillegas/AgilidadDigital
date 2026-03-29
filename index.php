@@ -501,7 +501,79 @@ require 'includes/header.php';
 			<!-- ================================================================
 			     CONTACT CTA
 			     ================================================================ -->
-			<section class="call-to-action call-to-action-strong-grey content-align-center call-to-action-in-footer" id="contacto">
+			<!-- ================================================================
+			     INSIGHTS TEASER
+			     ================================================================ -->
+			<section class="section bg-color-grey border-0 m-0 py-5">
+				<div class="container py-4">
+					<div class="row justify-content-center text-center mb-5">
+						<div class="col-lg-7 appear-animation" data-appear-animation="fadeInUpShorter">
+							<span class="text-color-primary font-weight-bold text-2 text-uppercase letter-spacing-2 d-block mb-3">Knowledge Hub</span>
+							<?php if ($lang === 'en'): ?>
+							<h2 class="font-weight-bold text-7 mb-3">Judgment Before Technology</h2>
+							<p class="text-4 text-color-default">Analysis and decision frameworks for SMBs that want to build a solid technology foundation — without hype, without detours.</p>
+							<?php else: ?>
+							<h2 class="font-weight-bold text-7 mb-3">Criterio antes que tecnología</h2>
+							<p class="text-4 text-color-default">Análisis y marcos de decisión para PyMEs que quieren construir una base tecnológica sólida — sin hype, sin rodeos.</p>
+							<?php endif; ?>
+						</div>
+					</div>
+					<div class="row gy-4 mb-5">
+						<div class="col-md-4 appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="100">
+							<div class="text-center p-4 h-100" style="background:#fff;border-radius:8px;box-shadow:0 2px 14px rgba(0,0,0,0.06);">
+								<div style="width:54px;height:54px;border-radius:50%;background:rgba(0,136,204,0.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+									<i class="fas fa-search" style="color:#0088CC;font-size:1.2rem;"></i>
+								</div>
+								<?php if ($lang === 'en'): ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Deep Analysis</h4>
+								<p class="text-color-default text-3 mb-0">Articles that go beyond the surface to address the real decisions behind technology.</p>
+								<?php else: ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Análisis profundo</h4>
+								<p class="text-color-default text-3 mb-0">Artículos que van más allá de la superficie para abordar las decisiones reales detrás de la tecnología.</p>
+								<?php endif; ?>
+							</div>
+						</div>
+						<div class="col-md-4 appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+							<div class="text-center p-4 h-100" style="background:#fff;border-radius:8px;box-shadow:0 2px 14px rgba(0,0,0,0.06);">
+								<div style="width:54px;height:54px;border-radius:50%;background:rgba(0,136,204,0.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+									<i class="fas fa-compass" style="color:#0088CC;font-size:1.2rem;"></i>
+								</div>
+								<?php if ($lang === 'en'): ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Decision Frameworks</h4>
+								<p class="text-color-default text-3 mb-0">Practical tools to evaluate, compare, and decide with clarity — without relying on vendor promises.</p>
+								<?php else: ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Marcos de decisión</h4>
+								<p class="text-color-default text-3 mb-0">Herramientas prácticas para evaluar, comparar y decidir con claridad — sin depender de promesas de vendedores.</p>
+								<?php endif; ?>
+							</div>
+						</div>
+						<div class="col-md-4 appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="300">
+							<div class="text-center p-4 h-100" style="background:#fff;border-radius:8px;box-shadow:0 2px 14px rgba(0,0,0,0.06);">
+								<div style="width:54px;height:54px;border-radius:50%;background:rgba(0,136,204,0.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
+									<i class="fas fa-lightbulb" style="color:#0088CC;font-size:1.2rem;"></i>
+								</div>
+								<?php if ($lang === 'en'): ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Applied Criterion</h4>
+								<p class="text-color-default text-3 mb-0">Insights grounded in real consulting experience — not theoretical or generic.</p>
+								<?php else: ?>
+								<h4 class="font-weight-bold text-color-dark text-4 mb-2">Criterio aplicado</h4>
+								<p class="text-color-default text-3 mb-0">Análisis basados en experiencia real de consultoría — no teóricos ni genéricos.</p>
+								<?php endif; ?>
+							</div>
+						</div>
+					</div>
+					<div class="row justify-content-center appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="150">
+						<div class="col-auto text-center">
+							<a href="insights.php" class="btn btn-primary btn-lg font-weight-semibold px-5 py-3">
+								<i class="fas fa-lightbulb me-2"></i>
+								<?php if ($lang === 'en'): ?>Explore our Insights<?php else: ?>Explorar Análisis<?php endif; ?>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+<section class="call-to-action call-to-action-strong-grey content-align-center call-to-action-in-footer" id="contacto">
 				<div class="container py-5">
 					<div class="row py-3">
 						<div class="col-md-9 col-lg-9">

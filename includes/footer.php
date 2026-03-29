@@ -1,4 +1,5 @@
-<?php // includes/footer.php ?>
+<?php // includes/footer.php
+$assetBase = $assetBase ?? ''; ?>
 
 	</div><!-- //.main -->
 
@@ -13,7 +14,7 @@
 				<!-- Brand -->
 				<div class="col-sm-12 col-lg-5">
 					<div class="mb-4">
-						<a href="index.php" style="text-decoration:none;">
+						<a href="<?= $assetBase ?>index.php" style="text-decoration:none;">
 							<span style="font-family:'Poppins',sans-serif;font-size:1.45rem;font-weight:800;color:#fff;letter-spacing:-0.5px;">Agilidad <span style="color:#0088CC;">Digital</span></span>
 						</a>
 					</div>
@@ -31,11 +32,12 @@
 				<div class="col-sm-6 col-lg-3">
 					<h6 style="color:#fff;font-weight:700;font-size:0.75rem;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1.25rem;"><?= $t['footer_nav_label'] ?></h6>
 					<ul class="list-unstyled mb-0" style="display:flex;flex-direction:column;gap:0.65rem;">
-						<li><a href="nosotros.php"           style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_about'] ?></a></li>
-						<li><a href="metodologia.php"        style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_methodology'] ?></a></li>
-						<li><a href="como-te-ayudamos.php"   style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_how'] ?></a></li>
-						<li><a href="servicios.php"          style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_services'] ?></a></li>
-						<li><a href="contacto.php"           style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_contact'] ?></a></li>
+						<li><a href="<?= $assetBase ?>nosotros.php"           style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_about'] ?></a></li>
+						<li><a href="<?= $assetBase ?>metodologia.php"        style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_methodology'] ?></a></li>
+						<li><a href="<?= $assetBase ?>como-te-ayudamos.php"   style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_how'] ?></a></li>
+						<li><a href="<?= $assetBase ?>servicios.php"          style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_services'] ?></a></li>
+						<li><a href="<?= $assetBase ?>insights.php"           style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_insights'] ?></a></li>
+						<li><a href="<?= $assetBase ?>contacto.php"           style="color:rgba(255,255,255,0.45);font-size:0.875rem;text-decoration:none;" onmouseover="this.style.color='#0088CC'" onmouseout="this.style.color='rgba(255,255,255,0.45)'"><?= $t['nav_contact'] ?></a></li>
 					</ul>
 				</div>
 
@@ -77,11 +79,11 @@
 
 </div><!-- //.body -->
 
-<script src="vendor/plugins/js/plugins.min.js"></script>
-<script src="theme-js/theme.js"></script>
-<script src="theme-js/views/view.contact.js"></script>
-<script src="js/custom.js"></script>
-<script src="theme-js/theme.init.js"></script>
+<script src="<?= $assetBase ?>vendor/plugins/js/plugins.min.js"></script>
+<script src="<?= $assetBase ?>theme-js/theme.js"></script>
+<script src="<?= $assetBase ?>theme-js/views/view.contact.js"></script>
+<script src="<?= $assetBase ?>js/custom.js"></script>
+<script src="<?= $assetBase ?>theme-js/theme.init.js"></script>
 
 </body>
 </html>

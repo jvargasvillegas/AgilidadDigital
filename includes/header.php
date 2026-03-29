@@ -1,15 +1,18 @@
 <?php
 // includes/header.php
 // Variables expected from the calling page:
-//   $activePage : string — 'home'|'about'|'methodology'|'how'|'services'|'contact'
+//   $activePage : string — 'home'|'about'|'methodology'|'how'|'services'|'insights'|'contact'
+//   $assetBase  : string — '' for root pages, '../' for subfolder pages (default: '')
 //   $t          : array  — loaded by includes/lang.php
 //   $lang       : string — 'es'|'en'
+$assetBase = (isset($assetBase) && !empty($assetBase)) ? $assetBase : '';
 $pages = [
     'home'        => ['file' => 'index.php',              'label' => $t['nav_home']],
     'about'       => ['file' => 'nosotros.php',           'label' => $t['nav_about']],
     'methodology' => ['file' => 'metodologia.php',        'label' => $t['nav_methodology']],
     'how'         => ['file' => 'como-te-ayudamos.php',   'label' => $t['nav_how']],
     'services'    => ['file' => 'servicios.php',          'label' => $t['nav_services']],
+    'insights'    => ['file' => 'insights.php',           'label' => $t['nav_insights']],
     'contact'     => ['file' => 'contacto.php',           'label' => $t['nav_contact']],
 ];
 $navIcons = [
@@ -18,18 +21,32 @@ $navIcons = [
     'methodology' => 'fa-route',
     'how'         => 'fa-hands-helping',
     'services'    => 'fa-th-large',
+    'insights'    => 'fa-lightbulb',
     'contact'     => 'fa-comment-dots',
 ];
 // SEO — canonical and hreflang base URLs
-$baseUrl      = 'https://agilidaddigital.com/';
-$currentFile  = basename($_SERVER['PHP_SELF']);
-$canonicalUrl = ($currentFile === 'index.php') ? $baseUrl : $baseUrl . $currentFile;
-$hrefEs       = $canonicalUrl . '?lang=es';
-$hrefEn       = $canonicalUrl . '?lang=en';
+$baseUrl = 'https://agilidaddigital.com/';
+if (!isset($canonicalUrl)) {
+    $currentPath  = ltrim($_SERVER['PHP_SELF'], '/');
+    $canonicalUrl = ($currentPath === 'index.php') ? $baseUrl : $baseUrl . $currentPath;
+}
+$hrefEs = $canonicalUrl . '?lang=es';
+$hrefEn = $canonicalUrl . '?lang=en';
 ?>
 <!DOCTYPE html>
 <html lang="<?= $t['lang_html'] ?>" class="light">
 <head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBJ6KLCT6S"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-YBJ6KLCT6S', {
+		'language': '<?= $lang ?>'
+	  });
+	</script>
 
 	<!-- Basic -->
 	<meta charset="utf-8">
@@ -69,29 +86,29 @@ $hrefEn       = $canonicalUrl . '?lang=en';
 	<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
 	<!-- Vendor CSS -->
-	<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
-	<link rel="stylesheet" href="vendor/fontawesome-free/css/all.min.css">
-	<link rel="stylesheet" href="vendor/animate/animate.compat.css">
-	<link rel="stylesheet" href="vendor/simple-line-icons/css/simple-line-icons.min.css">
-	<link rel="stylesheet" href="vendor/owl.carousel/assets/owl.carousel.min.css">
-	<link rel="stylesheet" href="vendor/owl.carousel/assets/owl.theme.default.min.css">
-	<link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/fontawesome-free/css/all.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/animate/animate.compat.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/simple-line-icons/css/simple-line-icons.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/owl.carousel/assets/owl.carousel.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/owl.carousel/assets/owl.theme.default.min.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>vendor/magnific-popup/magnific-popup.min.css">
 
 	<!-- Theme CSS -->
-	<link rel="stylesheet" href="theme-css/theme.css">
-	<link rel="stylesheet" href="theme-css/theme-elements.css">
-	<link rel="stylesheet" href="theme-css/theme-blog.css">
-	<link rel="stylesheet" href="theme-css/theme-shop.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/theme.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/theme-elements.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/theme-blog.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/theme-shop.css">
 
 	<!-- Demo CSS -->
-	<link rel="stylesheet" href="theme-css/demos/demo-digital-agency-2.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/demos/demo-digital-agency-2.css">
 
 	<!-- Skin CSS -->
-	<link rel="stylesheet" href="theme-css/skins/skin-digital-agency-2.css">
-	<link rel="stylesheet" href="theme-css/skins/default.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/skins/skin-digital-agency-2.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>theme-css/skins/default.css">
 
 	<!-- Site Custom CSS -->
-	<link rel="stylesheet" href="css/custom.css">
+	<link rel="stylesheet" href="<?= $assetBase ?>css/custom.css">
 
 	<style>
 		/* Language switcher */
@@ -152,7 +169,7 @@ $hrefEn       = $canonicalUrl . '?lang=en';
 					<div class="header-column">
 						<div class="header-row">
 							<div class="header-logo">
-								<a href="index.php">
+								<a href="<?= $assetBase ?>index.php">
 									<span class="ad-logo-text">Agilidad <span class="text-color-primary">Digital</span></span>
 								</a>
 							</div>
@@ -167,7 +184,7 @@ $hrefEn       = $canonicalUrl . '?lang=en';
 										<ul class="nav nav-pills" id="mainNav">
 											<?php foreach ($pages as $key => $page): ?>
 											<li>
-												<a class="dropdown-item<?= $activePage === $key ? ' active' : '' ?>" href="<?= $page['file'] ?>">
+												<a class="dropdown-item<?= $activePage === $key ? ' active' : '' ?>" href="<?= $assetBase . $page['file'] ?>">
 													<i class="fas <?= $navIcons[$key] ?> me-1"></i> <?= $page['label'] ?>
 												</a>
 											</li>
